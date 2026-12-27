@@ -1,48 +1,53 @@
-<p align="center"><img src="./assets/hero.svg" width="100%" alt="Yazhini P, Computer Science Engineering student and software developer"></p>
+<img src="./assets/hero.svg" width="100%" alt="Yazhini P, Computer Science Engineering student seeking entry-level IT and software developer roles">
 
-## Hi, I’m Yazhini 👋
+<p align="center"><a href="https://github.com/Yazhini373?tab=repositories"><b>All my repositories</b></a></p>
 
-I’m a final-year Computer Science Engineering student at K. Ramakrishnan College of Technology, Trichy (class of 2027). I like solving programming problems and building apps that are useful in everyday life. I’m looking for software developer roles.
+<img src="./assets/h1.svg" width="100%" alt="Hello, I’m Yazhini">
 
-## Highlights
+I’m a final-year Computer Science Engineering student at K. Ramakrishnan College of Technology, Tiruchirappalli. I build web and mobile applications and enjoy solving programming problems. I hold HackerRank 5-star badges in C++, Java and Python. Expected graduation: 2027.
 
-- ⭐ HackerRank 5-star badges in **C++, Java and Python**
-- 🏅 2nd rank in semester 5, topper in Computer Networks
-- 🎓 CGPA 8.46 (through semester 6)
-- 🎤 Presented the Smart Voice Assisted Healthcare Platform at ICIRIST 2026
+<img src="./assets/h2.svg" width="100%" alt="Things I’ve built">
 
-## Projects
+<a href="https://github.com/Yazhini373/SMART-VOICE-ASSISTED-HEALTHCARE-PLATFORM"><img src="./assets/healthcare.svg" width="100%" alt="Smart Voice Assisted Healthcare"></a>
 
-| Project | What it does | Built with |
-|---|---|---|
-| [Smart Voice Assisted Healthcare Platform](https://github.com/Yazhini373/SMART-VOICE-ASSISTED-HEALTHCARE-PLATFORM) | Team project: medicine reminders with SMS escalation and prescription scanning | Flask, Twilio, OCR |
-| [E-Commerce Cart](https://github.com/Yazhini373/E-commerce-cart-application-using-data-structure-) | Shopping cart built on a circular doubly linked list | C |
-| [ATM Simulation System](https://github.com/Yazhini373/-CGB1201-JAVAPROGRAMMING---ATM-SIMULATION-SYSTEM) | Simulates everyday ATM operations | Java |
-| KRCT College Website | Team project: college website hosted on the cloud | Azure VM, NSG, Blob Storage |
+<a href="https://github.com/Yazhini373/kampus"><img src="./assets/kampus.svg" width="100%" alt="Kampus"></a>
 
-## Skills
+<a href="https://github.com/Yazhini373/Hotel-Reservation-System"><img src="./assets/hotel.svg" width="100%" alt="Hotel Reservation System"></a>
 
-| Area | Tools |
-|---|---|
-| Languages | Java · Python · C · C++ · JavaScript |
-| App and backend | Flutter · Flask · REST APIs |
-| Data and cloud | MySQL · Firebase · Microsoft Azure |
-| Services | Twilio |
+<a href="https://github.com/Yazhini373/-CGB1201-JAVAPROGRAMMING---ATM-SIMULATION-SYSTEM"><img src="./assets/atm.svg" width="100%" alt="ATM Simulation System"></a>
 
-## Certifications
+<a href="https://github.com/Yazhini373/E-commerce-cart-application-using-data-structure-"><img src="./assets/cart.svg" width="100%" alt="E-Commerce Cart"></a>
+
+<a href="https://github.com/Yazhini373/BASIC-WEB-SCRAPING-USING-PYTHON"><img src="./assets/scraper.svg" width="100%" alt="Web Scraping"></a>
+
+<img src="./assets/azure.svg" width="100%" alt="KRCT College Website">
+
+ATM project [report](https://github.com/Yazhini373/CGB1201-JAVAPROGRAMMING---ATM-SIMULATION-SYSTEM---REPORT) and [slides](https://github.com/Yazhini373/CGB1201-JAVAPROGRAMMING---ATM-SIMULATION-SYSTEM---PPT)
+
+**Research and academic work:** maritime surveillance with self-supervised learning and graph neural networks, Student Event Hub (Flutter and Firebase concept), smart garbage bin, and AC condensate recovery system.
+
+<img src="./assets/h3.svg" width="100%" alt="The tools I work with">
+
+<img src="./assets/skills.svg" width="100%" alt="Java, Python, C, C++, JavaScript, HTML, CSS, Flask, SQLAlchemy, Android, Flutter, MySQL, SQLite, MongoDB, Firebase, Azure, Git and GitHub">
+
+**Also:** REST APIs, Cloudinary, Firebase Cloud Messaging, Twilio, Tesseract OCR, data structures, problem solving and computer networks
+
+<img src="./assets/h4.svg" width="100%" alt="My journey so far">
+
+<img src="./assets/journey.svg" width="100%" alt="Full Stack Web Development intern, INSPIRE AI (2025); Presented the healthcare platform at ICIRIST 2026; CICADA’25 national hackathon, KPRIET; Paper presentation at ICONNECT-2024, KRCT; 2nd rank in semester 5 and Computer Networks topper; CGPA 8.46 (through semester 6)">
+
+Also: GenAI Powered Data Analytics job simulation (Tata on Forage), Industry 5.0 workshop at VIT Vellore, Applications of Mathematics in Data Science workshop at Kongunadu College.
+
+### Certifications
 
 - Cloud Architect Master’s Program, Simplilearn (2026)
 - Azure AZ-305, AZ-104 and Azure Fundamentals training, Simplilearn (2026)
 - AWS Solutions Architect Associate training, Simplilearn (2025)
 - Azure AI Engineer AI-102 training, Simplilearn (2025)
+- Programming in Java and Data Analytics using Advanced Excel, Viwise Tech Softwares (2025)
+- Digital Marketing, Infosys Springboard (2025)
 
-## My contributions
+<img src="./assets/h5.svg" width="100%" alt="Let’s build something useful">
 
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Yazhini373/Yazhini373/output/snake-dark.svg">
-    <img width="100%" alt="Snake animation moving across my GitHub contribution graph" src="https://raw.githubusercontent.com/Yazhini373/Yazhini373/output/snake.svg">
-  </picture>
-</p>
+<img src="./assets/footer.svg" width="100%" alt="Thanks for visiting">
 
-<p align="center"><img src="./assets/footer.svg" width="100%" alt="Thanks for visiting"></p>
