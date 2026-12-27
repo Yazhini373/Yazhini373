@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 120" width="1200" height="120" role="img" aria-label="Thanks for visiting">
+<style>.w{animation:m 9s linear infinite}@keyframes m{to{transform:translateX(-600px)}}@media (prefers-reduced-motion:reduce){.w{animation:none}}</style>
+<defs><clipPath id="fclip"><rect width="1200" height="120" rx="18"/></clipPath></defs>
+<g clip-path="url(#fclip)"><rect width="1200" height="120" fill="#10070C"/>
+<path class="w" d="M0,85 q150,-40 300,0 t300,0 q150,-40 300,0 t300,0 q150,-40 300,0 t300,0 V120H0Z" fill="#451126"/>
+<text x="600" y="52" text-anchor="middle" font-family="Georgia,serif" font-size="30" fill="#F8F0F3">Thanks for visiting. Let’s build something.</text></g></svg>
